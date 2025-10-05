@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://33crwqg4exlj"]
+
+[ext_resource type="Texture2D" uid="uid://co81eci5hq2mr" path="res://Screenshot 2025-10-05 221012.png" id="1_tmwu8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5bng4"]
+radius = 30.0
+height = 60.0
+
+[node name="CharacterBody2D2" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(410, 441)
+texture = ExtResource("1_tmwu8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(410, 442)
+shape = SubResource("CapsuleShape2D_5bng4")

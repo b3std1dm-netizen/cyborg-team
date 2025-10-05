@@ -1,0 +1,324 @@
+[gd_scene load_steps=13 format=3 uid="uid://dfr6mwuoqnrh5"]
+
+[ext_resource type="Texture2D" uid="uid://dixq76cnfgqde" path="res://Green.png" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://ydapsuxh1gcr" path="res://Terrain (16x16).png" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bwdt5440pgplh" path="res://main_characters.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://33crwqg4exlj" path="res://scenes/Enemy_character.tscn" id="4_7mycd"]
+[ext_resource type="Texture2D" uid="uid://c806x0hf6gwbc" path="res://download.png" id="5_lquwl"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_272bh"]
+texture = ExtResource("2_1bvp3")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+17:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:1/0 = 0
+18:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:1/0 = 0
+19:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0xm2m"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_272bh")
+
+[sub_resource type="GDScript" id="GDScript_1bvp3"]
+script/source = "extends CharacterBody2D
+
+
+const SPEED = 300.0
+const JUMP_VELOCITY = -600.0
+
+
+func _physics_process(delta: float) -> void:
+	# Add the gravity.
+	if not is_on_floor():
+		velocity += get_gravity() * delta
+
+	# Handle jump.
+	if Input.is_action_just_pressed(\"ui_accept\") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
+
+	# Get the input direction and handle the movement/deceleration.
+	# As good practice, you should replace UI actions with custom gameplay actions.
+	var direction := Input.get_axis(\"ui_left\", \"ui_right\")
+	if direction:
+		velocity.x = direction * SPEED
+	else:
+		velocity.x = move_toward(velocity.x, 0, SPEED)
+
+	move_and_slide()
+"
+
+[sub_resource type="GDScript" id="GDScript_7mycd"]
+script/source = "extends StaticBody2D
+
+@onready var you_died_label = get_node(\"/root/Main/YouDiedLabel\")
+
+func _ready():
+	var area = $Area2D
+	if area:
+		area.connect(\"body_entered\", Callable(self, \"_on_body_entered\"))
+	else:
+		print(\"Error: Area2D node not found!\")
+
+func _on_body_entered(body):
+	get_tree().paused = true
+	you_died_label.visible = true
+	you_died_label.text = \"You Died\"
+"
+
+[sub_resource type="GDScript" id="GDScript_272bh"]
+script/source = "extends StaticBody2D
+
+@onready var you_died_label = get_node(\"/root/Main/YouDiedLabel\")
+
+func _ready():
+	var area = $Area2D
+	if area:
+		area.connect(\"body_entered\", Callable(self, \"_on_body_entered\"))
+	else:
+		print(\"Error: Area2D node not found!\")
+
+func _on_body_entered(body):
+	get_tree().paused = true
+	you_died_label.visible = true
+	you_died_label.text = \"You Died\"
+"
+
+[sub_resource type="GDScript" id="GDScript_lquwl"]
+script/source = "extends Label
+
+func show_message(message: String) -> void:
+	text = message
+	visible = true
+"
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1bvp3"]
+
+[node name="Node" type="Node"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 4.0
+offset_right = 2.0
+offset_bottom = 23.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ig7tw")
+stretch_mode = 1
+
+[node name="TileMap" type="TileMap" parent="."]
+texture_filter = 1
+position = Vector2(-2, 0)
+scale = Vector2(3, 3)
+tile_set = SubResource("TileSet_0xm2m")
+format = 2
+layer_0/tile_data = PackedInt32Array(851968, 458752, 0, 851969, 458752, 0, 851970, 458752, 0, 851971, 458752, 0, 851972, 458752, 0, 851973, 458752, 0, 851974, 458752, 0, 851975, 458752, 0, 851976, 458752, 0, 851977, 458752, 0, 851978, 458752, 0, 851979, 458752, 0, 851980, 458752, 0, 851981, 458752, 0, 851982, 458752, 0, 851987, 458752, 0, 851988, 458752, 0, 851989, 458752, 0, 851990, 458752, 0, 851991, 458752, 0, 851985, 458752, 0, 851984, 458752, 0, 851983, 458752, 0, 458753, 458752, 1, 524289, 458752, 1, 589825, 458752, 1, 655361, 458752, 1, 720897, 458752, 1, 786433, 458752, 1, 589826, 458752, 2, 655362, 458752, 2, 720898, 458752, 1, 786434, 458752, 1, 458754, 458752, 1, 786432, 655360, 0, 720896, 655360, 0, 655360, 655360, 0, 589824, 655360, 0, 524288, 655360, 0, 458752, 655360, 0, 393216, 655360, 0, 327680, 655360, 0, 262144, 655360, 0, 196608, 655360, 0, 131072, 655360, 0, 65536, 655360, 0, 0, 655360, 0, 1, 655360, 0, 2, 655360, 0, 3, 655360, 0, 4, 655360, 0, 5, 655360, 0, 6, 655360, 0, 7, 655360, 0, 9, 655360, 0, 10, 655360, 0, 11, 655360, 0, 12, 655360, 0, 13, 655360, 0, 14, 655360, 0, 15, 655360, 0, 16, 655360, 0, 17, 655360, 0, 18, 655360, 0, 19, 655360, 0, 20, 655360, 0, 21, 655360, 0, 22, 655360, 0, 23, 655360, 0, 65559, 655360, 0, 131095, 655360, 0, 196631, 655360, 0, 262167, 655360, 0, 327703, 655360, 0, 393239, 655360, 0, 458775, 655360, 0, 524311, 655360, 0, 589847, 655360, 0, 655383, 655360, 0, 720919, 655360, 0, 786455, 655360, 0, 8, 655360, 0, 327681, 393216, 0, 327682, 524288, 0, 393217, 458752, 1, 393218, 393216, 0, 393219, 458752, 0, 393220, 524288, 0, 458756, 458752, 2, 524292, 458752, 2, 524291, 458752, 2, 524290, 458752, 2, 458755, 458752, 2, 589827, 458752, 2, 655363, 458752, 2, 720899, 458752, 2, 786435, 458752, 2, 655382, 393216, 2, 655381, 393216, 2, 720917, 393216, 2, 786453, 393216, 2, 720918, 524288, 0, 786454, 393216, 2, 393223, 393216, 2, 458759, 393216, 2, 458760, 393216, 2, 393224, 393216, 2, 327687, 393216, 0, 327688, 458752, 0, 327691, 393216, 0, 327692, 458752, 0, 327693, 524288, 0, 393227, 393216, 2, 393228, 393216, 2, 393229, 393216, 2, 524303, 393216, 2, 524304, 393216, 2, 458767, 393216, 0, 458768, 524288, 0, 589843, 393216, 0, 589844, 458752, 0, 589845, 458752, 0, 589846, 524288, 0, 786451, 393216, 2, 720915, 393216, 2, 655379, 393216, 2, 655380, 393216, 2, 720916, 393216, 2, 786452, 393216, 2, 786440, 524288, 0, 786449, 524288, 2, 786448, 524288, 2, 786447, 524288, 2, 786444, 524288, 2, 786443, 524288, 2, 786442, 524288, 2, 786439, 393216, 0, 720906, 393216, 0, 720907, 458752, 0, 720908, 524288, 0, 720911, 393216, 0, 720912, 458752, 0, 720913, 524288, 0, 720910, 1245184, 1, 720909, 1114112, 1, 327690, 1245184, 1, 327689, 1114112, 1, 262161, 458752, 0)
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("3_lquwl")]
+position = Vector2(81, 337)
+script = SubResource("GDScript_1bvp3")
+
+[node name="ss" parent="." instance=ExtResource("4_7mycd")]
+visible = false
+position = Vector2(-137, -204)
+script = SubResource("GDScript_7mycd")
+
+[node name="CharacterBody2D7" parent="." instance=ExtResource("4_7mycd")]
+position = Vector2(-134, -246)
+script = SubResource("GDScript_272bh")
+
+[node name="CharacterBody2D8" parent="." instance=ExtResource("4_7mycd")]
+position = Vector2(48, -28)
+script = SubResource("GDScript_272bh")
+
+[node name="flag" parent="." instance=ExtResource("4_7mycd")]
+position = Vector2(155, 28)
+script = SubResource("GDScript_272bh")
+
+[node name="CharacterBody2D9" parent="." instance=ExtResource("4_7mycd")]
+position = Vector2(296, -284)
+script = SubResource("GDScript_272bh")
+
+[node name="CharacterBody2D10" parent="." instance=ExtResource("4_7mycd")]
+position = Vector2(258, -52)
+script = SubResource("GDScript_272bh")
+
+[node name="Label" type="Label" parent="."]
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.041
+offset_left = 470.0
+offset_top = 130.0
+offset_right = -588.0
+offset_bottom = -490.568
+script = SubResource("GDScript_lquwl")
+
+[node name="flag2" type="StaticBody2D" parent="."]
+texture_filter = 1
+physics_material_override = SubResource("PhysicsMaterial_1bvp3")
+
+[node name="Download" type="Sprite2D" parent="."]
+position = Vector2(75, 84.00001)
+scale = Vector2(0.23611112, 0.2618026)
+texture = ExtResource("5_lquwl")
+
+[node name="CharacterBody2D6" parent="." instance=ExtResource("4_7mycd")]
+position = Vector2(457, -104)
+script = SubResource("GDScript_272bh")
